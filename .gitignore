@@ -1,0 +1,11 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Data / model folders (if large)
+data/
+model/
+
+# Logs / temp files
+*.log
